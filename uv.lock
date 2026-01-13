@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.12, <4.0"
 resolution-markers = [
     "sys_platform == 'darwin'",
@@ -811,7 +811,7 @@ wheels = [
 [[package]]
 name = "datatrove"
 version = "0.7.0"
-source = { git = "https://github.com/huggingface/datatrove.git?rev=finepdfs#13c51cf24d1eadef52701949d386741e142c69be" }
+source = { git = "https://github.com/huggingface/datatrove.git#0b855cb3dc1694fdfac0f920af06d412d3baa2f8" }
 dependencies = [
     { name = "dill" },
     { name = "fsspec" },
@@ -1601,7 +1601,7 @@ requires-dist = [
     { name = "accelerate", specifier = ">=1.10.1" },
     { name = "aiofiles", specifier = ">=24.1.0" },
     { name = "boto3", specifier = ">=1.40.18" },
-    { name = "datatrove", extras = ["io", "processing", "s3"], git = "https://github.com/huggingface/datatrove.git?rev=finepdfs" },
+    { name = "datatrove", extras = ["io", "processing", "s3"], git = "https://github.com/huggingface/datatrove.git" },
     { name = "dnspython", specifier = ">=2.8.0" },
     { name = "docling", editable = "docling_code/docling" },
     { name = "docling-core", editable = "docling_code/docling-core" },

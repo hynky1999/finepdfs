@@ -30,7 +30,7 @@ dependencies = [
 docling-ibm-models = { workspace = true }
 docling-core = { workspace = true }
 docling = { workspace = true }
-datatrove = { git = "https://github.com/huggingface/datatrove.git", rev = "finepdfs" }
+datatrove = { git = "https://github.com/huggingface/datatrove.git" }
 
 [tool.uv.workspace]
 members = [
